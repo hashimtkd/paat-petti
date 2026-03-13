@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "408339185565",
+    "project_id": "patt-petti-ff4e5",
+    "storage_bucket": "patt-petti-ff4e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408339185565:android:4667f7231f7ba9fc6f3974",
+        "android_client_info": {
+          "package_name": "com.example.paat_petti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjw8Rf50cGyMenkCrhyj_yra-yhh4wX7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
