@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:paat_petti/core/constants/app_routes.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/constants/strings.dart';
 import 'package:paat_petti/core/utils/extenstions.dart';
-import 'package:paat_petti/views/auth/widgets/buttons.dart';
-import 'package:paat_petti/widgets/common/text_fields.dart';
+import 'package:paat_petti/presentation/auth/widgets/buttons.dart';
+import 'package:paat_petti/presentation/widgets/common/text_fields.dart';
 
 class ResetPasswordScreen extends StatelessWidget {
   ResetPasswordScreen({super.key});
@@ -38,7 +37,6 @@ class ResetPasswordScreen extends StatelessWidget {
               AuthTextFieldButton(
                 text: AppStrings.sendLink,
                 onTap: () {
-                 
                   Navigator.pop(context);
                 },
               ),

@@ -3,9 +3,9 @@ import 'package:paat_petti/core/constants/colors.dart';
 
 import 'package:paat_petti/core/constants/strings.dart';
 import 'package:paat_petti/core/utils/extenstions.dart';
-import 'package:paat_petti/views/home/widgets/recentlyPlayedSection.dart';
-import 'package:paat_petti/views/home/widgets/recommendedSection.dart';
-import 'package:paat_petti/views/home/widgets/userProfileSection.dart';
+import 'package:paat_petti/presentation/home/widgets/recentlyPlayedSection.dart';
+import 'package:paat_petti/presentation/home/widgets/recommendedSection.dart';
+import 'package:paat_petti/presentation/home/widgets/userProfileSection.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});

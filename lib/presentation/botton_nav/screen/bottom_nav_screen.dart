@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/constants/strings.dart';
-import 'package:paat_petti/views/botton_nav/controller/bottom_nav_controller.dart';
+import 'package:paat_petti/presentation/botton_nav/controller/bottom_nav_controller.dart';
 
 class BottomNavScreen extends StatefulWidget {
   const BottomNavScreen({super.key});

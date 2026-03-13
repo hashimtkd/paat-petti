@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/constants/strings.dart';
 import 'package:paat_petti/core/utils/extenstions.dart';
-import 'package:paat_petti/views/search/widgets/recent_searches.dart';
-import 'package:paat_petti/views/search/widgets/search_field.dart';
+import 'package:paat_petti/presentation/search/widgets/recent_searches.dart';
+import 'package:paat_petti/presentation/search/widgets/search_field.dart';
 
 class SearchScreen extends StatelessWidget {
   const SearchScreen({super.key});

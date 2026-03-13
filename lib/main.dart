@@ -3,11 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:paat_petti/core/constants/app_routes.dart';
 import 'package:paat_petti/core/constants/theme.dart';
 import 'package:paat_petti/firebase_options.dart';
-import 'package:paat_petti/views/auth/screens/signin_screen.dart';
-import 'package:paat_petti/views/auth/screens/signup_screen.dart';
-import 'package:paat_petti/views/auth/screens/reset_password_screen.dart';
-import 'package:paat_petti/views/botton_nav/screen/bottom_nav_screen.dart';
-import 'package:paat_petti/views/splash/splash_screen.dart';
+
+import 'package:paat_petti/presentation/auth/screens/reset_password_screen.dart';
+import 'package:paat_petti/presentation/auth/screens/signin_screen.dart';
+import 'package:paat_petti/presentation/auth/screens/signup_screen.dart';
+import 'package:paat_petti/presentation/botton_nav/screen/bottom_nav_screen.dart';
+import 'package:paat_petti/presentation/splash/splash_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

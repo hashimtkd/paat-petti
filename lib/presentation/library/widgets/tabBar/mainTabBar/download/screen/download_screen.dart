@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:paat_petti/views/library/widgets/tabBar/mainTabBar/download/subTabBar/tabBars/sub_tab_bar.dart';
-import 'package:paat_petti/views/library/widgets/tabBar/mainTabBar/download/subTabBar/screens/album_grid.dart';
-import 'package:paat_petti/views/library/widgets/tabBar/mainTabBar/download/subTabBar/screens/artist_grid.dart';
-import 'package:paat_petti/views/library/widgets/tabBar/mainTabBar/download/subTabBar/screens/music_grid.dart';
+import 'package:paat_petti/presentation/library/widgets/tabBar/mainTabBar/download/subTabBar/tabBars/sub_tab_bar.dart';
+import 'package:paat_petti/presentation/library/widgets/tabBar/mainTabBar/download/subTabBar/screens/album_grid.dart';
+import 'package:paat_petti/presentation/library/widgets/tabBar/mainTabBar/download/subTabBar/screens/artist_grid.dart';
+import 'package:paat_petti/presentation/library/widgets/tabBar/mainTabBar/download/subTabBar/screens/music_grid.dart';
 
 class DownloadSection extends StatelessWidget {
   const DownloadSection({super.key});

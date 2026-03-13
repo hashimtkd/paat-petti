@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/utils/extenstions.dart';
-import 'package:paat_petti/views/music/widgets/icon_buttons.dart';
-import 'package:paat_petti/views/music/widgets/music_control_buttons.dart';
-import 'package:paat_petti/views/music/widgets/music_headings.dart';
-import 'package:paat_petti/views/music/widgets/music_image.dart';
-import 'package:paat_petti/views/music/widgets/music_progress_bar.dart';
+import 'package:paat_petti/presentation/music/widgets/icon_buttons.dart';
+import 'package:paat_petti/presentation/music/widgets/music_control_buttons.dart';
+import 'package:paat_petti/presentation/music/widgets/music_headings.dart';
+import 'package:paat_petti/presentation/music/widgets/music_image.dart';
+import 'package:paat_petti/presentation/music/widgets/music_progress_bar.dart';
 
 class MusicScreen extends StatelessWidget {
   const MusicScreen({super.key});

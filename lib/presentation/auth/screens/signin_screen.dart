@@ -4,9 +4,10 @@ import 'package:paat_petti/core/constants/app_routes.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/constants/strings.dart';
 import 'package:paat_petti/core/utils/extenstions.dart';
-import 'package:paat_petti/views/auth/widgets/buttons.dart';
-import 'package:paat_petti/views/auth/widgets/space_line.dart';
-import 'package:paat_petti/widgets/common/text_fields.dart';
+import 'package:paat_petti/presentation/auth/widgets/buttons.dart';
+import 'package:paat_petti/presentation/auth/widgets/space_line.dart';
+
+import 'package:paat_petti/presentation/widgets/common/text_fields.dart';
 
 class SigninScreen extends StatelessWidget {
   SigninScreen({super.key});
