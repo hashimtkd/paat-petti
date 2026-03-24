@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/constants/image_paths.dart';
 
 import 'package:paat_petti/core/utils/extenstions.dart';
+import 'package:paat_petti/presentation/auth/bolc/auth_bloc.dart';
+import 'package:paat_petti/presentation/auth/bolc/auth_event.dart';
 
 class AuthTextFieldButton extends StatelessWidget {
   final String text;
@@ -54,11 +57,16 @@ class GoogleSignInButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Image.asset(
-      AppImages.google,
-      height: 20,
-      width: 20,
-      fit: BoxFit.contain,
+    return InkWell(
+      onTap: () {
+        context.read<AuthBloc>().add(SignInWithGoogleEvent());
+      },
+      child: Image.asset(
+        AppImages.google,
+        height: 20,
+        width: 20,
+        fit: BoxFit.contain,
+      ),
     );
   }
 }

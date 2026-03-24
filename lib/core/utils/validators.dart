@@ -9,10 +9,7 @@ class Validators {
           return 'Please enter a valid email address';
         }
       } else {
-        final phoneRegex = RegExp(r'^\d{10}$');
-        if (!phoneRegex.hasMatch(value)) {
-          return 'Please enter a valid 10-digit phone number';
-        }
+        return 'Please enter a valid email address';
       }
     }
 

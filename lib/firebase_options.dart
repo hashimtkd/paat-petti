@@ -63,6 +63,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '408339185565',
     projectId: 'patt-petti-ff4e5',
     storageBucket: 'patt-petti-ff4e5.firebasestorage.app',
+    androidClientId: '408339185565-0o6l96npkar2el0u9or6re0h3e20j17j.apps.googleusercontent.com',
+    iosClientId: '408339185565-fmf4b8c1tv55csukilo3oj63r1jo2a55.apps.googleusercontent.com',
     iosBundleId: 'com.example.paatPetti',
   );
 
