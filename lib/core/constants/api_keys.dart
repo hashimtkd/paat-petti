@@ -1,4 +1,4 @@
 class ApiKeys {
-  static const String spotifyClientId = "b6887f85c7b744d28796ea950c4c96da";
-  static const String spotifyClientSecret = "e0852f1987a146179c432b2e47214f1f";
+  static const String jamendoClientId = "326ad6f0";
+  static const String jamendoClientSecret = "9b0525689cef04a83e1ec8979eb5a106";
 }

@@ -15,7 +15,7 @@ import 'package:paat_petti/presentation/auth/widgets/space_line.dart';
 import 'package:paat_petti/presentation/widgets/common/text_fields.dart';
 
 class SigninScreen extends StatefulWidget {
-  SigninScreen({super.key});
+  const SigninScreen({super.key});
 
   @override
   State<SigninScreen> createState() => _SigninScreenState();

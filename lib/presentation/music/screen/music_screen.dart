@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:paat_petti/core/constants/colors.dart';
+import 'package:paat_petti/core/services/player_service.dart';
 import 'package:paat_petti/core/utils/extenstions.dart';
 import 'package:paat_petti/presentation/music/widgets/icon_buttons.dart';
 import 'package:paat_petti/presentation/music/widgets/music_control_buttons.dart';
@@ -15,7 +16,7 @@ class MusicScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          "Ophelia by Steven",
+          PlayerService.currentTitle ?? "Unknown Title",
           style: TextStyle(color: AppColors.secondaryTextColor).medium.size(18),
         ),
         centerTitle: true,
@@ -30,7 +31,11 @@ class MusicScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           spacing: 20,
           children: [
-            MusicImage(image: "assets/images/download.jpg"),
+            MusicImage(
+              image:
+                  PlayerService.currentAlbumImage ??
+                  "https://via.placeholder.com/224",
+            ),
             MusicHeadings(heading: "Opehelia", artist: "Steven Price"),
             MusicProgressBar(),
             MusicControlButtons(),

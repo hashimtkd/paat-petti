@@ -8,7 +8,7 @@ class AppTextField extends StatefulWidget {
   final Widget? suffixIcon;
   final IconData? prefixIcon;
   final bool isPasswordField;
-  AppTextField({
+  const AppTextField({
     super.key,
     required this.hintText,
     required this.controller,

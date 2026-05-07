@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:paat_petti/core/constants/colors.dart';
 import 'package:paat_petti/core/constants/image_paths.dart';
-
 import 'package:paat_petti/core/utils/extenstions.dart';
 import 'package:paat_petti/presentation/auth/bolc/auth_bloc.dart';
 import 'package:paat_petti/presentation/auth/bolc/auth_event.dart';

@@ -11,7 +11,7 @@ class MusicImage extends StatelessWidget {
       width: 224,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.all(Radius.circular(36)),
-        image: DecorationImage(image: AssetImage(image), fit: BoxFit.fill),
+        image: DecorationImage(image: NetworkImage(image), fit: BoxFit.fill),
       ),
     );
   }
